@@ -1,3 +1,33 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>LinkNest</title><link>https://ch0992.github.io/linknest-blog/</link><description>Recent content on LinkNest</description><generator>Hugo</generator><language>ko-kr</language><atom:link href="https://ch0992.github.io/linknest-blog/index.xml" rel="self" type="application/rss+xml"/><item><title>About</title><link>https://ch0992.github.io/linknest-blog/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ch0992.github.io/linknest-blog/about/</guid><description>&lt;h2 id="linknest"&gt;LinkNest&lt;/h2&gt;
-&lt;p&gt;LinkNest 기술 블로그입니다.&lt;/p&gt;
-&lt;p&gt;개발 과정에서 배운 것들, 사용한 기술들, 그리고 인사이트를 공유합니다.&lt;/p&gt;</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>LinkNest</title><link>https://ch0992.github.io/linknest-blog/</link><description>Recent content on LinkNest</description><generator>Hugo</generator><language>ko-kr</language><lastBuildDate>Sat, 28 Mar 2026 09:00:00 -0500</lastBuildDate><atom:link href="https://ch0992.github.io/linknest-blog/index.xml" rel="self" type="application/rss+xml"/><item><title>LinkNest — AI가 링크를 대신 읽어주는 개인 지식 라이브러리</title><link>https://ch0992.github.io/linknest-blog/posts/2026-03-28-linknest-intro/</link><pubDate>Sat, 28 Mar 2026 09:00:00 -0500</pubDate><guid>https://ch0992.github.io/linknest-blog/posts/2026-03-28-linknest-intro/</guid><description>공유 버튼 한 번으로 AI가 요약·분류·저장. LinkNest가 만들어가는 개인 링크 큐레이션 서비스를 소개합니다.</description></item><item><title>About LinkNest</title><link>https://ch0992.github.io/linknest-blog/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ch0992.github.io/linknest-blog/about/</guid><description>&lt;h2 id="linknest란"&gt;LinkNest란?&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;어떤 앱에서든 링크를 공유하는 순간, AI가 자동으로 요약·분류·저장해주는 개인 링크 큐레이션 서비스&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;링크는 저장하지만 나중에 보지 않는다. 저장된 링크가 쌓일수록 관리는 불가능해진다. LinkNest는 이 문제를 해결합니다.&lt;/p&gt;
+&lt;p&gt;공유 버튼 한 번으로 AI가 즉시 본문을 파싱하고, 요약을 생성하고, 카테고리와 태그를 자동으로 붙여줍니다. 원본을 다시 방문하지 않아도 내용을 바로 확인할 수 있고, 내 지식 라이브러리가 자동으로 쌓입니다.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="핵심-기능"&gt;핵심 기능&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;단계&lt;/th&gt;
+&lt;th&gt;기능&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Capture&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Share Intent로 어떤 앱에서든 링크 전송&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Processing&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;AI 자동 요약 · 카테고리 분류 · 태그 생성&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Library&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;카드형 목록, 검색, 필터로 빠르게 찾기&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr&gt;
+&lt;h2 id="이-블로그에-대해"&gt;이 블로그에 대해&lt;/h2&gt;
+&lt;p&gt;LinkNest를 만들어가는 과정에서 배운 기술들, 설계 결정들, 그리고 시행착오를 기록합니다.&lt;/p&gt;</description></item></channel></rss>
